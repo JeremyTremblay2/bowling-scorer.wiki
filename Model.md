@@ -1,8 +1,3 @@
-<style>
-    .otherPackage {
-        background-color: red;
-    }
-</style>
 # Model
 Before starting the development of the app, we have made a class diagram correspondig to the [sketches](https://github.com/JeremyTremblay2/bowling-scorer/wiki/Sketches) that we had drawn.  
 
