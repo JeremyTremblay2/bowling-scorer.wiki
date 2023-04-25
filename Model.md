@@ -4,11 +4,11 @@
     }
 </style>
 # Model
-Before starting the development of the app, we have made a class diagram correspondig to the [sketches](https://codefirst.iut.uca.fr/git/jeremy.tremblay/bowling-scorer/wiki/Sketches) that we had drawn.  
+Before starting the development of the app, we have made a class diagram correspondig to the [sketches](https://github.com/JeremyTremblay2/bowling-scorer/wiki/Sketches) that we had drawn.  
 
 You can here see the main class diagram we have made for our Bowling Scorer app. We also group some classes together to create small parts of this diagram (packages), and we described them.
 
-If you have a question or a suggestion about these diagrams, you can always open a ticket on the [issue page](https://codefirst.iut.uca.fr/git/jeremy.tremblay/bowling-scorer/issues).
+If you have a question or a suggestion about these diagrams, you can always open a ticket on the [issue page](https://github.com/JeremyTremblay2/bowling-scorer/issues).
 
 ## Full class diagram
 
@@ -267,7 +267,7 @@ A complete scoreboard looks like this for example:
 
 > A score table describing the results of a player.
 
-The modeling of these frames and the way it is possible to write in them can be found on the other part of our model available [on this page] (https://codefirst.iut.uca.fr/git/jeremy.tremblay/bowling-scorer/wiki/FrameWriterModel).
+The modeling of these frames and the way it is possible to write in them can be found on the other part of our model available [on this page](https://github.com/JeremyTremblay2/bowling-scorer/wiki/FrameWriterModel).
 
 -----------  
 
@@ -281,7 +281,7 @@ Then we represent our `ScoreTable` as a collection of those `Frame`s. Of course,
 
 The difficulty here is that the table score will be calculated and manipulated differently depending on the bowling rules that will be used. To have a flexible application allowing to easily change the desired bowling rules, we wanted to set up a system allowing a future user to implement and use his own rules. So we thought of a very expandable design.
 
-For this, we had to identify what these rules were. The first thing that came to mind was how to write in frames, and frames themselves. Indeed, we are not going to manipulate the same frames and write the same things according to the rules that we want. We have to implement a design to leave the possibility to the user, but it has already been described [on this page](https://codefirst.iut.uca.fr/git/jeremy.tremblay/bowling-scorer/wiki/FrameWriterModel), since it is part of a completely separate project.
+For this, we had to identify what these rules were. The first thing that came to mind was how to write in frames, and frames themselves. Indeed, we are not going to manipulate the same frames and write the same things according to the rules that we want. We have to implement a design to leave the possibility to the user, but it has already been described [on this page](https://github.com/JeremyTremblay2/bowling-scorer/wiki/FrameWriterModel), since it is part of a completely separate project.
 
 The difficulty here is to calculate the score through all these frames, since a *strike* or a *spear* earns 10 points immediately and also adds the score of the next two shots to the current stroke. To implement this algorithm, we want to keep a way to easily change this algorithm, but also the way we will add a score to a frame (in particular when this frame has more than two boxes, as in the last frame which leaves the possibility the player to make up to 3 shots). 
 
@@ -698,4 +698,4 @@ This package focuses on detailing the facade that will allow our application to 
 
 As detailed previously, we modeled the system of players, score and game. But we currently have a `PlayerManager` and a `GameManager`. But we want to group our model, so that a single class can manage the internal logic of our application.
 
-More details about `BowlingManager` [here](https://codefirst.iut.uca.fr/git/jeremy.tremblay/bowling-scorer/wiki/Persist)
+More details about `BowlingManager` [here](https://github.com/JeremyTremblay2/bowling-scorer/wiki/Persist)
