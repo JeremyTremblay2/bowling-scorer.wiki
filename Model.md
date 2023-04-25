@@ -527,21 +527,18 @@ It is ultimately this strategy that allows us to modulate our application and le
 This package focuses more on players who will be playing bowling games.
 
 ```mermaid
-	classDiagram
-		class Statistics {
+    classDiagram
+        class Statistics {
             -scores: IList~int~
             -throwResults: IDictionary~ThrowResult, int~
-
-        	-/NumberOfVictory: int
+            -/NumberOfVictory: int
             -/NumberOfDefeat: int
             -/NumberOfGames: int
             -/BestScore: int
             -/Scores: ReadOnlyCollection~int~
             -/ThrowResults: ReadOnlyDictionary~ThrowResult, int~
-            
             +/MediumThrow: int
             +/MediumScore: int
-            
             ~AddGame(player: Player, game: Game) bool
             ~RemoveGame(player: Player, game: Game) bool
         }
@@ -555,7 +552,7 @@ This package focuses more on players who will be playing bowling games.
             +RemoveGameFromStatistics(game: Game) bool
         }
         class PlayerManager {
-        	+PlayerManager(players: Player[])
+            +PlayerManager(players: Player[])
             +AddSelectedPlayer(player: Player) bool 
             +AddSelectedPlayers(players: Player[]) IEnumerable~Player~
             +RemoveSelectedPlayer(player: Player) bool
@@ -599,7 +596,7 @@ This package focuses primarily on managing bowling games.
         class Game {
             -scores: IDictionnary~Player, TableScore~
             +GameStatusChanged: event EventHandler~GameStatusChangedEventArgs~
-        	-/ID: int
+            -/ID: int
             -/IsFinished: bool
             -/CreationDate: DateTime
             -/CurrentTurn: int
@@ -607,7 +604,6 @@ This package focuses primarily on managing bowling games.
             -/Scores: ReadOnlyDictionnary~Player, TableScore~
             +Winner : Player
             +Loser : Player
-            
             +Game(rules: ARules, ID: int, players: IEnumerable~Player~, date: DateTime)
             +Game(rules: ARules, ID: int, players: IEnumerable~Player~)
             +Game(rules: ARules, players: IEnumerable~Player~)
